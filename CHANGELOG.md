@@ -6,6 +6,8 @@
 - [#23](https://github.com/bbatsov/batppuccin-emacs/pull/23): Theme about 180 built-in faces whose defaults hardcode colors from outside the palette: `help-key-binding`,
   the Customize state tags, the Ediff ancestor faces, `org-habit`, `org-column`, `proced`, `package`, `rcirc`,
   `todo-mode`, the Emacs 31 `elisp-*` faces and more.
+- [#24](https://github.com/bbatsov/batppuccin-emacs/pull/24): Theme the remaining built-in faces that hardcode a color (`sieve`, the `transient-key-*` faces, ERC's header line
+  and keep-place indicator, `diary-button`, `scroll-bar`), and have the test suite fail when a new Emacs brings in more of them.
 - [#22](https://github.com/bbatsov/batppuccin-emacs/pull/22): Fix `batppuccin-get-color`,
   `batppuccin-with-colors`, `batppuccin-reload` and `batppuccin-list-colors` failing with
   "No Batppuccin theme is active" on Emacs 27 and 28, which never recorded the active variant.

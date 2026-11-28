@@ -419,6 +419,7 @@ The light flavor.")
          `(widget-single-line-field ((,class (:background ,bat-surface0))))
          `(widget-button-pressed ((,class (:foreground ,bat-red))))
          `(widget-documentation ((,class (:foreground ,bat-subtext1))))
+         `(scroll-bar ((,class (:foreground ,bat-overlay1 :background ,bat-mantle))))
 
 ;;;;; fill-column-indicator
          `(fill-column-indicator ((,class (:foreground ,bat-surface0 :weight normal))))
@@ -497,6 +498,7 @@ The light flavor.")
          `(show-paren-match ((,class (:foreground ,bat-text :background ,bat-surface1 :weight bold))))
          `(show-paren-match-expression ((,class (:background ,bat-surface0))))
          `(show-paren-mismatch ((,class (:foreground ,bat-base :background ,bat-red :weight bold :underline t))))
+         `(blink-matching-paren-offscreen ((,class (:inherit show-paren-match))))
 
 ;;;;; completions
          `(completions-annotations ((,class (:foreground ,bat-overlay2))))
@@ -646,6 +648,11 @@ The light flavor.")
          `(erc-timestamp-face ((,class (:foreground ,bat-overlay1))))
          `(erc-underline-face ((,class (:underline t))))
          `(erc-dangerous-host-face ((,class (:foreground ,bat-red))))
+         `(erc-fill-wrap-merge-indicator-face ((,class (:foreground ,bat-overlay1))))
+         `(erc-header-line ((,class (:foreground ,bat-text :background ,bat-surface0))))
+         `(erc-inverse-face ((,class (:foreground ,bat-base :background ,bat-text))))
+         `(erc-keep-place-indicator-arrow ((,class (:foreground ,bat-green))))
+         `(erc-keep-place-indicator-line ((,class (:underline (:style wave :color ,bat-green)))))
 
 ;;;;; flymake
          `(flymake-error ((,class (:underline (:style wave :color ,bat-red)))))
@@ -1030,6 +1037,7 @@ The light flavor.")
          `(calendar-month-header ((,class (:foreground ,bat-mauve :weight bold))))
          `(holiday ((,class (:foreground ,bat-peach))))
          `(diary ((,class (:foreground ,bat-yellow))))
+         `(diary-button ((,class (:foreground ,bat-blue :underline t))))
 
 ;;;;; completion-preview
          `(completion-preview ((,class (:foreground ,bat-overlay1))))
@@ -1254,6 +1262,12 @@ The light flavor.")
                                                                       :box (:line-width -1 :style pressed-button)))))
          `(window-tool-bar-button-disabled ((,class (:foreground ,bat-overlay1 :background ,bat-mantle
                                                                  :box (:line-width -1 :style released-button)))))
+
+;;;;; sieve
+         `(sieve-action-commands ((,class (:foreground ,bat-blue))))
+         `(sieve-control-commands ((,class (:foreground ,bat-mauve))))
+         `(sieve-tagged-arguments ((,class (:foreground ,bat-peach))))
+         `(sieve-test-commands ((,class (:foreground ,bat-teal))))
 
 ;;;; Third-party packages
 ;;;;; evil
@@ -1786,6 +1800,15 @@ The light flavor.")
          `(transient-purple ((,class (:foreground ,bat-mauve :weight bold))))
          `(transient-red ((,class (:foreground ,bat-red :weight bold))))
          `(transient-teal ((,class (:foreground ,bat-teal :weight bold))))
+         `(transient-higher-level ((,class (:underline t))))
+         `(transient-key-exit ((,class (:foreground ,bat-red))))
+         `(transient-key-noop ((,class (:foreground ,bat-overlay1))))
+         `(transient-key-recurse ((,class (:foreground ,bat-peach))))
+         `(transient-key-return ((,class (:foreground ,bat-mauve))))
+         `(transient-key-stack ((,class (:foreground ,bat-blue :weight bold))))
+         `(transient-key-stay ((,class (:foreground ,bat-teal :weight bold))))
+         `(transient-mismatched-key ((,class (:foreground ,bat-yellow :underline t))))
+         `(transient-nonstandard-key ((,class (:foreground ,bat-yellow :underline t))))
 
 ;;;;; treemacs
          `(treemacs-directory-face ((,class (:foreground ,bat-blue :weight bold))))

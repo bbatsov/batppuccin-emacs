@@ -15,3 +15,19 @@
 ;; per-symbol suppression.  It reported nothing else here, so checkdoc and
 ;; relint do the linting and the package headers are covered by the suite.
 (setf eldev-lint-default '(doc re))
+
+;; The built-in faces are audited by the test suite.  Doing the same for
+;; third-party packages means installing them, so that part is a command to
+;; run by hand rather than something for CI.
+(eldev-defcommand batppuccin-audit-faces (&rest parameters)
+  "Report the faces of popular third-party packages that hardcode a
+color the theme doesn't override.  With no PACKAGEs, audit the list in
+`batppuccin-face-audit-packages'."
+  :command        audit-faces
+  :parameters     "[PACKAGE...]"
+  (eldev-call-process eldev-emacs-executable
+      `("--batch" "-Q" "-L" "." "-l" "test/batppuccin-face-audit.el"
+        "--eval" ,(format "(progn (add-to-list 'custom-theme-load-path default-directory) (batppuccin-face-audit-report 'batppuccin-mocha '%S))"
+                          (mapcar #'intern parameters)))
+    :forward-output t
+    :die-on-error   t))
