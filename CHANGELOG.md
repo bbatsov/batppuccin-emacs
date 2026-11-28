@@ -8,6 +8,7 @@
   `todo-mode`, the Emacs 31 `elisp-*` faces and more.
 - [#24](https://github.com/bbatsov/batppuccin-emacs/pull/24): Theme the remaining built-in faces that hardcode a color (`sieve`, the `transient-key-*` faces, ERC's header line
   and keep-place indicator, `diary-button`, `scroll-bar`), and have the test suite fail when a new Emacs brings in more of them.
+- [#25](https://github.com/bbatsov/batppuccin-emacs/pull/25): Add support for helm, and theme the faces of magit, lsp-mode, corfu, vertico, company, flycheck and markdown-mode that still showed a color of their own, such as the `lsp-headerline-breadcrumb-*` diagnostics, `magit-diff-our-heading` and `corfu-quick1`.
 - [#22](https://github.com/bbatsov/batppuccin-emacs/pull/22): Fix `batppuccin-get-color`,
   `batppuccin-with-colors`, `batppuccin-reload` and `batppuccin-list-colors` failing with
   "No Batppuccin theme is active" on Emacs 27 and 28, which never recorded the active variant.
